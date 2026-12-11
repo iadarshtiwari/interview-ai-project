@@ -1,16 +1,61 @@
-# React + Vite
+# Interview AI – AI-Powered Interview Preparation Platform
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## About the Project
+Interview AI is a web-based application designed to help users prepare for interviews. It provides an interactive platform for practicing interview-related questions and improving interview readiness.
 
-Currently, two official plugins are available:
+## Tech Stack
+- Frontend: React.js
+- Backend: Node.js, Express.js
+- Database: [Add the database actually used]
+- Other Technologies: [Add the actual AI/API and libraries used]
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Project Structure
+```text
+Interview-AI/
+├── Backend/
+└── Frontend/
+```
 
-## React Compiler
+## Features
+- AI-powered interview preparation (if implemented)
+- Interactive user interface
+- Backend API integration
+- [Add other verified features]
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Getting Started
 
-## Expanding the ESLint configuration
+### 1. Clone the repository
+```bash
+git clone https://github.com/iadarshtiwari/interview-ai-project.git
+```
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### 2. Open the project
+```bash
+cd interview-ai-project
+```
+
+### 3. Install dependencies
+
+For the frontend:
+```bash
+cd Frontend
+npm install
+```
+
+For the backend:
+```bash
+cd ../Backend
+npm install
+```
+
+### 4. Run the application
+
+Use the appropriate development commands defined in each folder's `package.json`.
+
+## Credits
+This project is based on an existing project by its original developer. I am studying and working on understanding and extending the application.
+
+## Author
+Adarsh Tiwari
+
+GitHub: https://github.com/iadarshtiwari
